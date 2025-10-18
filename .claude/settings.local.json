@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree -L 3 -I 'node_modules|Docs' --dirsfirst)",
+      "Bash(python -m py_compile app/main.py)",
+      "Bash(python -c \"import sys; sys.path.insert(0, ''.''); from app import config; print(''Config imported successfully'')\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "auth": {
+    "login": "התחברות",
+    "email": "דואר אלקטרוני",
+    "password": "סיסמה",
+    "loginButton": "התחבר"
+  },
+  "common": {
+    "loading": "טוען...",
+    "save": "שמור",
+    "cancel": "ביטול"
+  }
+}
