@@ -132,19 +132,35 @@ signflow/
 
 ## 📚 Documentation
 
-Complete documentation available in the `/docs` folder:
+### 📖 Getting Started
+- **[START-HERE.md](START-HERE.md)** - Quick start guide (Hebrew)
+- **[guides/QUICK_START.md](guides/QUICK_START.md)** - Quick start guide (English)
+- **[guides/STARTUP_INSTRUCTIONS.md](guides/STARTUP_INSTRUCTIONS.md)** - Detailed startup instructions
 
-- **[00-DEVELOPMENT-PROMPT.md](docs/00-DEVELOPMENT-PROMPT.md)** - Quick reference for developers
-- **[01-ARCHITECTURE.md](docs/01-ARCHITECTURE.md)** - System architecture overview
-- **[02-DATABASE-DESIGN.md](docs/02-DATABASE-DESIGN.md)** - Database schema and design
-- **[03-API-SPECIFICATION.md](docs/03-API-SPECIFICATION.md)** - Complete API reference
-- **[04-FRONTEND-DESIGN.md](docs/04-FRONTEND-DESIGN.md)** - Frontend components and design
-- **[05-DEPLOYMENT-DOCKER.md](docs/05-DEPLOYMENT-DOCKER.md)** - Deployment guide
+### 🔧 Technical Documentation
+- **[docs/00-DEVELOPMENT-PROMPT.md](docs/00-DEVELOPMENT-PROMPT.md)** - Quick reference for developers
+- **[docs/01-ARCHITECTURE.md](docs/01-ARCHITECTURE.md)** - System architecture overview
+- **[docs/02-DATABASE-DESIGN.md](docs/02-DATABASE-DESIGN.md)** - Database schema and design
+- **[docs/03-API-SPECIFICATION.md](docs/03-API-SPECIFICATION.md)** - Complete API reference
+- **[docs/04-FRONTEND-DESIGN.md](docs/04-FRONTEND-DESIGN.md)** - Frontend components and design
+- **[docs/05-DEPLOYMENT-DOCKER.md](docs/05-DEPLOYMENT-DOCKER.md)** - Deployment guide
 
-### Additional Resources
+### 🤖 Claude Code Resources
+- **[claude/CLAUDE_CODE_BUILD.md](claude/CLAUDE_CODE_BUILD.md)** - Complete build instructions for Claude Code
+- **[claude/CLAUDE_CODE_COMMANDS.md](claude/CLAUDE_CODE_COMMANDS.md)** - Ready-to-use Claude Code commands
 
-- **[CLAUDE_CODE_BUILD.md](CLAUDE_CODE_BUILD.md)** - Complete build instructions for Claude Code
-- **[CLAUDE_CODE_COMMANDS.md](CLAUDE_CODE_COMMANDS.md)** - Ready-to-use Claude Code commands
+### 📋 Reference
+- **[reference/COMPONENT_ROUTE_REFERENCE.md](reference/COMPONENT_ROUTE_REFERENCE.md)** - Component and route reference
+
+### 📦 Release Notes
+- **[releases/v1.1.0/](releases/v1.1.0/)** - Current version (v1.1.0)
+- **[releases/v1.0.0/](releases/v1.0.0/)** - Initial release (v1.0.0)
+
+### 📝 Implementation Reports
+- **[implementation/](implementation/)** - Implementation completion reports
+- **[implementation/phases/](implementation/phases/)** - Phase-by-phase completion
+- **[implementation/ui/](implementation/ui/)** - UI implementation status
+- **[implementation/features/](implementation/features/)** - Feature implementation details
 
 ---
 
@@ -390,4 +406,4 @@ Built with:
 
 **Made with ❤️ for the Real Estate Industry**
 
-*Version 1.0.0 - MVP*
+*Version 1.1.0*

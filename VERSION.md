@@ -1,5 +1,12 @@
 # SignFlow Version History
 
+## Version 1.1.0 - October 21, 2025
+
+### Updates
+- Version bump to 1.1.0
+- Updated project dependencies
+- Documentation updates
+
 ## Version 1.0.0 - October 18, 2025
 
 ### Initial Release

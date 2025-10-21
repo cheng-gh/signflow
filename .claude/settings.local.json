@@ -3,7 +3,16 @@
     "allow": [
       "Bash(tree -L 3 -I 'node_modules|Docs' --dirsfirst)",
       "Bash(python -m py_compile app/main.py)",
-      "Bash(python -c \"import sys; sys.path.insert(0, ''.''); from app import config; print(''Config imported successfully'')\")"
+      "Bash(python -c \"import sys; sys.path.insert(0, ''.''); from app import config; print(''Config imported successfully'')\")",
+      "Bash(npm run dev)",
+      "Bash(npm run build)",
+      "Bash(docker-compose up:*)",
+      "Bash(timeout 10 sleep:*)",
+      "Bash(timeout 20 sleep:*)",
+      "Bash(timeout 30 sleep:*)",
+      "Bash(timeout 45 sleep:*)",
+      "Bash(timeout 60 sleep:*)",
+      "Bash(python -m uvicorn:*)"
     ],
     "deny": [],
     "ask": []

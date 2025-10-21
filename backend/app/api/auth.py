@@ -1,4 +1,4 @@
-from fastapi import APIRouter, Depends, HTTPException, status
+from fastapi import APIRouter, Depends, HTTPException, status, Request
 from fastapi.security import OAuth2PasswordRequestForm
 from sqlalchemy.orm import Session
 from datetime import timedelta
@@ -45,7 +45,7 @@ def login(
 
     access_token_expires = timedelta(minutes=settings.ACCESS_TOKEN_EXPIRE_MINUTES)
     access_token = create_access_token(
-        data={"sub": user.id, "email": user.email, "role": user.role.value},
+        data={"sub": str(user.id), "email": user.email, "role": user.role.value},
         expires_delta=access_token_expires
     )
 
@@ -85,3 +85,20 @@ def get_me(current_user: User = Depends(get_current_user)):
 @router.post("/logout")
 def logout(current_user: User = Depends(get_current_user)):
     return {"success": True, "message": "Logged out successfully"}
+
+@router.get("/debug-headers")
+def debug_headers(request: Request):
+    """Debug endpoint to see what headers are being received"""
+    logger.info("=== DEBUG HEADERS ===")
+    headers_dict = dict(request.headers)
+    logger.info(f"All headers: {headers_dict}")
+    auth_header = request.headers.get("authorization")
+    logger.info(f"Authorization header: {auth_header}")
+    return {
+        "success": True,
+        "data": {
+            "all_headers": headers_dict,
+            "authorization": auth_header,
+            "has_bearer": "Bearer" in str(auth_header) if auth_header else False
+        }
+    }

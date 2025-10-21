@@ -300,6 +300,6 @@ docker-compose exec db pg_dump -U signflow signflow > backup.sql
 
 ---
 
-**Version:** 1.0.0 MVP  
-**Date:** 2024-10-18  
+**Version:** 1.1.0
+**Date:** 2025-10-21
 **Status:** Ready for Development 🚀

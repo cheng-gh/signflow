@@ -19,7 +19,11 @@ class Settings(BaseSettings):
     SUPER_ADMIN_PASSWORD: str = "Aa12335!"
     SUPER_ADMIN_NAME: str = "Super Admin"
 
-    model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8")
+    model_config = SettingsConfigDict(
+        env_file=".env",
+        env_file_encoding="utf-8",
+        extra="ignore"  # Ignore extra fields in .env file
+    )
 
 @lru_cache()
 def get_settings():

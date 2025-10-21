@@ -74,7 +74,7 @@ def init_super_admin():
 app = FastAPI(
     title="SignFlow API",
     description="Digital Signature Platform for Real Estate",
-    version="1.0.0",
+    version="1.1.0",
     docs_url="/docs",
     redoc_url="/redoc"
 )
@@ -114,12 +114,27 @@ async def validation_exception_handler(request: Request, exc: RequestValidationE
         }
     )
 
+# Configure CORS for both development and Docker environments
+allowed_origins = [
+    "http://localhost:3000",
+    "http://localhost",
+    "http://localhost:80",
+    "http://127.0.0.1:3000",
+    "http://127.0.0.1",
+    "http://frontend:3000",  # Docker service name
+]
+
+# Add any additional origins from environment
+if os.getenv("FRONTEND_URL"):
+    allowed_origins.append(os.getenv("FRONTEND_URL"))
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://localhost"],
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
+    expose_headers=["*"],
 )
 
 if not os.path.exists("uploads"):
@@ -135,7 +150,7 @@ app.include_router(reports.router, prefix="/api/reports", tags=["Reports"])
 
 @app.get("/")
 async def root():
-    return {"message": "SignFlow API", "version": "1.0.0", "docs": "/docs"}
+    return {"message": "SignFlow API", "version": "1.1.0", "docs": "/docs"}
 
 @app.get("/health")
 async def health_check():
